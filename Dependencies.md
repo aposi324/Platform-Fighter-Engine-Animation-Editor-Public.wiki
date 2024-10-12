@@ -1,0 +1,1 @@
+[Emu](https://github.com/DragoniteSpam/Emu) - a GUI toolkit for GameMaker, which is heavily leveraged by the editor window.
