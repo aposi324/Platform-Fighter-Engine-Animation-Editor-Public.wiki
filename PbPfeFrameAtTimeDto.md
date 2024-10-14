@@ -1,0 +1,1 @@
+This struct describes details about a frame at a given time with details such as if it's the first timer value for which the frame is displayed.
