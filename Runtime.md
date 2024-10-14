@@ -1,0 +1,1 @@
+The runtime is a collection of functions that leverage the [[PbPfeAnimation]] struct to simplify the scripting of attacks and animations.
