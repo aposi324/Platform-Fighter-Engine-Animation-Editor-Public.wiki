@@ -14,8 +14,9 @@ Click "Save As" and save the animation in your project's included files.
 Load the animation into a variable in the figher's init file with the following function call:  
 
 `pb_pfe_load_animation_from_file(working_director + "path_to_animation")`;
+***
 
-
+## Use the animation for an attack
 Create an attack script and link to it in the character's init file as usual. Call `pb_pfe_attack_play(_animation)` with the appropriate arguments to perform the attack. 
 
 The following is an example attack script that leverages an animation with a tag to time when to create a hitbox.
