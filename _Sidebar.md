@@ -11,6 +11,8 @@
 [[PbPfeAnimation]]
 
 [[PbPfeAnimationFrame]]
+
+[[PbPfeFrameAtTimeDto]]
 ***
 [[Runtime]]
 
