@@ -1,11 +1,8 @@
-## Creating the animation
-Follow the installation instructions
-***
-### Go to animation editor
+## Go to animation editor
 Set rm_animation_editor to be the first room and run the game
 ***
 
-### Create the basic animation file
+## Create the basic animation file
 Press "import" to import a sprite asset to the animation window. This will create a basic animation to start from.
 
 You can use the arrow keys to scrub the timeline and '[' ']' to increase or decrease duration of the showing frame.
@@ -13,7 +10,7 @@ You can use the arrow keys to scrub the timeline and '[' ']' to increase or decr
 Click "Save As" and save the animation in your project's included files.
 ***
 
-### Load the animation in-game
+## Load the animation in-game
 Load the animation into a variable in the figher's init file with the following function call:  
 
 `pb_pfe_load_animation_from_file(working_director + "path_to_animation")`;
